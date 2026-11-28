@@ -258,10 +258,33 @@ p { margin: 0 0 1em; }
 .form-note { margin: 0; color: var(--muted); font-size: 0.9rem; min-height: 1.4em; }
 
 /* Footer */
-.site-footer { background: #152A21; color: #9DB3A6; padding: 1.75rem 0; font-size: 0.9rem; }
-.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.site-footer { background: #152A21; color: #9DB3A6; padding: 3rem 0 1.75rem; font-size: 0.9rem; }
 .site-footer .logo { color: #fff; }
 .site-footer p { margin: 0; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 2rem; }
+.footer-brand p { margin-top: 1rem; line-height: 1.6; }
+.site-footer h4 { margin: 0 0 0.9rem; color: #fff; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.footer-links { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.site-footer a { text-decoration: none; overflow-wrap: anywhere; }
+.site-footer a:hover { color: var(--amber); }
+.footer-social { display: flex; gap: 0.75rem; }
+.footer-social a { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid rgba(200, 164, 92, 0.5); transition: background 0.2s, border-color 0.2s; }
+.footer-social a:hover { background: var(--amber); border-color: var(--amber); }
+.footer-social svg { width: 20px; height: 20px; fill: none; stroke: var(--amber); stroke-width: 1.8; }
+.footer-social a:hover svg { stroke: var(--navy); }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(157, 179, 166, 0.2); font-size: 0.85rem; }
+.site-footer > .footer-bottom:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* Privacy policy page */
+.legal { max-width: 70ch; }
+.legal h1 { font-size: clamp(2rem, 4vw, 2.6rem); }
+.legal h2 { font-size: 1.3rem; max-width: none; margin-top: 2rem; }
+.legal p, .legal li { color: var(--muted); }
+.legal ul { padding-left: 1.25rem; margin: 0 0 1em; display: grid; gap: 0.4rem; }
+.legal a { color: var(--amber-dark); font-weight: 600; }
+.legal-updated { font-size: 0.9rem; }
 
 /* Responsive */
 @media (max-width: 960px) {

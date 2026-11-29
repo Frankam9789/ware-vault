@@ -56,6 +56,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-11-28 | Dook | dookofedinburgh.com | Handmade salt soap, bath salts (Edinburgh, own shop). CH Active SC617766, accounts filed 26 Aug 2026 |
 | 2026-11-28 | Wild Sage + Co | (Faire / Peace with the Wild) | Cold-process soaps, balms, shampoo/shaving soap, ~25 products (Hoarwithy, Herefordshire). CH Active 12617369, CS 25 May 2026 |
 | 2026-11-28 | SMUG | sleepsmug.com | Shower steamers, sleep masks, satin pillowcases (London). CH Active 16326315 (Are You Smug Ltd), accounts filed 23 Nov 2026 |
+| 2026-11-29 | The Candle Brand | thecandlebrand.co.uk | Candles, diffusers, wax melts in ~15 scents, family-run (Tharston, Norfolk). CH Active 12168721, CS 20 Sep 2026 |
+| 2026-11-29 | Candles Bloom | candlesbloom.com | Hand-poured candles and wax melts, family-run (Birmingham). CH Active 14550769, accounts 15 Sep 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -67,6 +69,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Trinkety Paws (Wellingborough): CH Active, CS 20 Oct 2026; BioThane dog collars/leads, range probably big (colours x sizes)
 - The Crafty Dog Co (Poole): CH Active, newest filing Apr 2026
 - Canine Capers Cheshire (Sandbach): CH Active, CS 25 Oct 2026; brand/range not checked
+
+- Braid & Bow (Faire): UK female-run hair clips/claws; no company match, not checked further
+- Louise Ines Son Jewellery (Brighton, NOTHS): handmade recycled silver; range not confirmed, no company match
 
 ## Skipped (and why)
 
@@ -101,3 +106,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Oh My Melt (Cheshire): 3.0 Trustpilot score, delivery complaints
 - Scents at No3: 2,300+ reviews, too big
 - Fair Cake Candles, Eye Candy Co: couldn't match to an active company
+- Abi Through The Ears (Stoke-on-Trent): 100+ scrunchie designs, too many SKUs
+- The Little Yorkshire Candle Company: Companies House shows accounts overdue
+- Greeting-card illustrators on Faire (Fawn & Thistle, Peggy & Kate, etc.): huge design ranges
+- Beehive Candle Co, Bewdley Candle Co, Fire Nest Candles, Langley Candles: no matching company and no dated activity found

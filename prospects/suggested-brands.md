@@ -16,6 +16,8 @@ Curator Natural Skincare, Lovendu, The Productivity Method, With Lyberty, Univer
 - The Stirling Candle Company: THE STIRLING CANDLE COMPANY LTD (SC759960), dissolved 17 Nov 2026
 - Skyn Bakery: SKYN BAKERY LTD (13050235), dissolved 25 Aug 2026
 - Grizzly Adam: GRIZZLY ADAM LTD (12671670), dissolved 14 May 2024
+- Beefayre (beeswax skincare, still listed at Autumn Fair): BEEFAYRE LIMITED (08064791) in LIQUIDATION since Jun 2024
+- House of Lady Muck (HOLM, East London skincare, still on Faire): company dissolved May 2023
 - MR WUFFles (dog treats): MR WUFFLES LIMITED (14569319), dissolved 10 Nov 2026 via compulsory strike-off
 - Tegen Accessories (probably): TEGEN ACCESSORIES LTD (08086981, Blackpool), dissolved 2019; may now trade as a sole trader
 
@@ -58,6 +60,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-11-28 | SMUG | sleepsmug.com | Shower steamers, sleep masks, satin pillowcases (London). CH Active 16326315 (Are You Smug Ltd), accounts filed 23 Nov 2026 |
 | 2026-11-29 | The Candle Brand | thecandlebrand.co.uk | Candles, diffusers, wax melts in ~15 scents, family-run (Tharston, Norfolk). CH Active 12168721, CS 20 Sep 2026 |
 | 2026-11-29 | Candles Bloom | candlesbloom.com | Hand-poured candles and wax melts, family-run (Birmingham). CH Active 14550769, accounts 15 Sep 2026 |
+| 2026-11-30 | Paws Right There | (Faire / Peace with the Wild) | Natural dog shampoos, balms, detangler + home fragrance, ~13-20 products (Cheshire, female-founded). CH Active 13887054, office change 9 Sep 2026 |
+| 2026-11-30 | Tarro Skincare | (Delli / Myza / Autumn Fair) | Farm-inspired balms, facial oils, lip balm, small range (founder Julie). CH Active 15971516, CS 18 Sep 2026 |
+| 2026-11-30 | Wilder Botanics | (Healf / John Bell & Croyden) | Herbal oils, bath soaks, body care, small-batch (London; Rachel & Charlie Landon). CH Active 11761651, office change 3 Sep 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -110,3 +115,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - The Little Yorkshire Candle Company: Companies House shows accounts overdue
 - Greeting-card illustrators on Faire (Fawn & Thistle, Peggy & Kate, etc.): huge design ranges
 - Beehive Candle Co, Bewdley Candle Co, Fire Nest Candles, Langley Candles: no matching company and no dated activity found
+- FRUU (London lip balms): stocked by Boots, John Lewis, Holland & Barrett; likely already has a warehouse, many flavours
+- Bramble & Bee (Lancashire): Companies House match is a Surrey company, couldn't confirm
+- Canine Creations Cheshire, Ruby and Sophia's Dog Bakery: no confident company match, not checked further

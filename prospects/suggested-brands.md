@@ -16,6 +16,7 @@ Curator Natural Skincare, Lovendu, The Productivity Method, With Lyberty, Univer
 - The Stirling Candle Company: THE STIRLING CANDLE COMPANY LTD (SC759960), dissolved 17 Nov 2026
 - Skyn Bakery: SKYN BAKERY LTD (13050235), dissolved 25 Aug 2026
 - Grizzly Adam: GRIZZLY ADAM LTD (12671670), dissolved 14 May 2024
+- Popmask (self-warming eye masks, Failsworth, still on Faire): POPMASK LTD (14532672) in LIQUIDATION since Aug 2026
 - Beefayre (beeswax skincare, still listed at Autumn Fair): BEEFAYRE LIMITED (08064791) in LIQUIDATION since Jun 2024
 - House of Lady Muck (HOLM, East London skincare, still on Faire): company dissolved May 2023
 - MR WUFFles (dog treats): MR WUFFLES LIMITED (14569319), dissolved 10 Nov 2026 via compulsory strike-off
@@ -63,6 +64,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-11-30 | Paws Right There | (Faire / Peace with the Wild) | Natural dog shampoos, balms, detangler + home fragrance, ~13-20 products (Cheshire, female-founded). CH Active 13887054, office change 9 Sep 2026 |
 | 2026-11-30 | Tarro Skincare | (Delli / Myza / Autumn Fair) | Farm-inspired balms, facial oils, lip balm, small range (founder Julie). CH Active 15971516, CS 18 Sep 2026 |
 | 2026-11-30 | Wilder Botanics | (Healf / John Bell & Croyden) | Herbal oils, bath soaks, body care, small-batch (London; Rachel & Charlie Landon). CH Active 11761651, office change 3 Sep 2026 |
+| 2026-12-01 | Glasgow Soap Company | (Faire) | Quirky Scottish-themed soaps, shower gel, lip balm, bath salts, husband-and-wife (Bishopbriggs, Glasgow). CH Active SC654620, accounts 19 Aug 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -77,6 +79,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - Braid & Bow (Faire): UK female-run hair clips/claws; no company match, not checked further
 - Louise Ines Son Jewellery (Brighton, NOTHS): handmade recycled silver; range not confirmed, no company match
+
+- Daisy Fresh Home Fragrances (Aberdare, Wales): aromatherapy bath salts; CH Active 15778892, CS 25 Jun 2026; no reviews yet, very new
+- Pillowboxed (London): silk eye masks; no company found, not checked further
 
 ## Skipped (and why)
 
@@ -118,3 +123,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - FRUU (London lip balms): stocked by Boots, John Lewis, Holland & Barrett; likely already has a warehouse, many flavours
 - Bramble & Bee (Lancashire): Companies House match is a Surrey company, couldn't confirm
 - Canine Creations Cheshire, Ruby and Sophia's Dog Bakery: no confident company match, not checked further
+- Village Wax Melts (Little Hulton/Radcliffe, Manchester): ~13,500 Trustpilot reviews, 30,000+ customers; too big for the usual target, but local if you ever want a larger client
+- Bathe Botanicals (Lurgan, NI): 1/5 NOTHS rating, ~10 orders in 4 years, too small
+- Matilda's Melts, Holly's House UK, Barefoot Bubbles, Lucky Leaf Bath Bombs: no confident company match, not checked further

@@ -65,6 +65,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-11-30 | Tarro Skincare | (Delli / Myza / Autumn Fair) | Farm-inspired balms, facial oils, lip balm, small range (founder Julie). CH Active 15971516, CS 18 Sep 2026 |
 | 2026-11-30 | Wilder Botanics | (Healf / John Bell & Croyden) | Herbal oils, bath soaks, body care, small-batch (London; Rachel & Charlie Landon). CH Active 11761651, office change 3 Sep 2026 |
 | 2026-12-01 | Glasgow Soap Company | (Faire) | Quirky Scottish-themed soaps, shower gel, lip balm, bath salts, husband-and-wife (Bishopbriggs, Glasgow). CH Active SC654620, accounts 19 Aug 2026 |
+| 2026-12-02 | The Tipsy Candle Co. | tipsycandle.co.uk | Cocktail-inspired soy candles, ~15-20 scents, founder Lucy (Ashbourne, Derbyshire). CH Active 17094368 (inc. Mar 2026); Gift of the Year 2026 entry |
+| 2026-12-02 | Purscents | purscents.co.uk | Aromatherapy candles + refill kits, ~10 scents (London SE12). CH Active 13772493, CS 23 Oct 2026 |
+| 2026-12-02 | The Candle Suite | thecandlesuite.com | Soy candles, wax melt bouquets, reed diffusers (Haslemere, Surrey Hills). CH Active 16678335, CS 2 Sep 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -82,6 +85,11 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - Daisy Fresh Home Fragrances (Aberdare, Wales): aromatherapy bath salts; CH Active 15778892, CS 25 Jun 2026; no reviews yet, very new
 - Pillowboxed (London): silk eye masks; no company found, not checked further
+
+- NOA (Manchester, founder Natasha Boorer, noa candles): vegan candles, wax bars, room mists, small team; no company found and no dated 2026 activity yet. LOCAL, worth a manual Instagram check
+- The Natural Spa Cosmetics (Exeter): CH Active 12063535, CS 23 Sep 2026; shampoo bars etc., range not checked
+- Soy Wax Village (Rushden): CH Active 14534376, newest filing May 2026; range not checked
+- Amaura London (diffusers; Amaura Ltd, Milton Keynes): CH Active, newest filing May 2026
 
 ## Skipped (and why)
 
@@ -126,3 +134,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Village Wax Melts (Little Hulton/Radcliffe, Manchester): ~13,500 Trustpilot reviews, 30,000+ customers; too big for the usual target, but local if you ever want a larger client
 - Bathe Botanicals (Lurgan, NI): 1/5 NOTHS rating, ~10 orders in 4 years, too small
 - Matilda's Melts, Holly's House UK, Barefoot Bubbles, Lucky Leaf Bath Bombs: no confident company match, not checked further
+- The Soy Candle Co (Bristol): company found is dissolved (Rugeley), couldn't confirm the brand
+- Handmade in Harpenden: company dissolved Nov 2023
+- The Luxe Candle Co (NOTHS): storefront says it has closed
+- Hello Happy Candle Co (Lake District), Bramble England, Safa Skincare: no confident company match

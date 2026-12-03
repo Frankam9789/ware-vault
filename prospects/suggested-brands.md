@@ -145,7 +145,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Handmade in Harpenden: company dissolved Nov 2023
 - The Luxe Candle Co (NOTHS): storefront says it has closed
 - Hello Happy Candle Co (Lake District), Bramble England, Safa Skincare: no confident company match
-
 - Letterbox Love (Ilkeston): letterbox gifts and crystal bracelets, broad gift range
 - The Happy Paws Company: mostly hand-stamped (personalised) pet tags
 - Charlie and Ivy's: company match shows accounts overdue

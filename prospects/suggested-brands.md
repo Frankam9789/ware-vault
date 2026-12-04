@@ -70,6 +70,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-02 | The Candle Suite | thecandlesuite.com | Soy candles, wax melt bouquets, reed diffusers (Haslemere, Surrey Hills). CH Active 16678335, CS 2 Sep 2026 |
 | 2026-12-03 | Bloom Remedies | bloomremedies.co.uk | Aromatherapy skincare, sleep mist, bath (Penzance, Cornwall; founder Marie Hall). CH Active 11221280, accounts 25 Jun 2026; Trustpilot ~174, reviews into 2026 |
 | 2026-12-03 | Wag & Wool | notonthehighstreet.com/wagandwool | British-wool dog jumpers and beanies (Uckfield, East Sussex). CH Active 12640274, CS 25 May 2026; Gift of the Year 2026 finalist (collection launched Jan 2026) |
+| 2026-12-04 | Neon Magpie | neon-magpie.co.uk | "Tiny Town" vegan miniature-building soaps, £8.50, illustrated packaging (Livingston, Scotland; founder Megan Hicklin). CH Active SC910161, incorporated 25 Nov 2026; Gift of the Year 2026 finalist (May 2026) |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -93,10 +94,11 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Soy Wax Village (Rushden): CH Active 14534376, newest filing May 2026; range not checked
 - Amaura London (diffusers; Amaura Ltd, Milton Keynes): CH Active, newest filing May 2026
 
-- Rosy Roo (Christchurch, Dorset; founder Sophie Tregellis): Gift of the Year 2026 Home Fragrance finalist; new company ROSY ROO LIMITED 17440896 set up 5 Sep 2026; range not found yet
 - UnderSky (outdoor activity cards for kids, ~£10): GOTY 2026 finalist; UNDERSKY LTD (Ayr) match unconfirmed
 - Raven Botanicals (Haddington, Scotland): CH Active SC685527, newest filing Jan 2026
 - Made For Life Organics (Newquay): CH Active, established since 2007, probably bigger
+
+- Jacwicks Design (Houghton le Spring, Sunderland; founder Ruth Jacobs): "Pet Perch" pet mat, GOTY 2026 finalist; CH Active 11363699, CS 22 May 2026; mats are bulkier than ideal
 
 ## Skipped (and why)
 
@@ -148,3 +150,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Letterbox Love (Ilkeston): letterbox gifts and crystal bracelets, broad gift range
 - The Happy Paws Company: mostly hand-stamped (personalised) pet tags
 - Charlie and Ivy's: company match shows accounts overdue
+- Rosy Roo (Dorset): Gift of the Year 2026 WINNER, but now stocked in 500+ retailers, too big
+- FYG (Back to Basics candles/hand creams): 12 fragrances across 6+ product types (60+ SKUs); old FYG LTD dissolved 2023
+- Meg Hawkins (Shropshire): broad range (fudge, home fragrance, stationery), sold via wholesaler Widdop
+- Victoria Eggs, Carrie Elspeth: established firms (since 2011 / 2003) with broad ranges
+- Marigold Charms: Companies House shows accounts overdue

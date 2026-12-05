@@ -71,6 +71,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-03 | Bloom Remedies | bloomremedies.co.uk | Aromatherapy skincare, sleep mist, bath (Penzance, Cornwall; founder Marie Hall). CH Active 11221280, accounts 25 Jun 2026; Trustpilot ~174, reviews into 2026 |
 | 2026-12-03 | Wag & Wool | notonthehighstreet.com/wagandwool | British-wool dog jumpers and beanies (Uckfield, East Sussex). CH Active 12640274, CS 25 May 2026; Gift of the Year 2026 finalist (collection launched Jan 2026) |
 | 2026-12-04 | Neon Magpie | neon-magpie.co.uk | "Tiny Town" vegan miniature-building soaps, £8.50, illustrated packaging (Livingston, Scotland; founder Megan Hicklin). CH Active SC910161, incorporated 25 Nov 2026; Gift of the Year 2026 finalist (May 2026) |
+| 2026-12-05 | Zesty Lemons London | (NOTHS / Creoate) | Refillable/ceramic candles, Carnival collection, votives; mother-and-son (Much Hadham, Herts). CH Active 13012552, CS 24 Nov 2026; Gift of the Year 2026 winner (Sep 2026) |
+| 2026-12-05 | Newt London | (NOTHS / Faire) | Scrunchies and twist headbands from recycled-plastic fabric, made in UK (founder Natalie Newton). CH Active 11983340, office change 10 Nov 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -99,6 +101,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Made For Life Organics (Newquay): CH Active, established since 2007, probably bigger
 
 - Jacwicks Design (Houghton le Spring, Sunderland; founder Ruth Jacobs): "Pet Perch" pet mat, GOTY 2026 finalist; CH Active 11363699, CS 22 May 2026; mats are bulkier than ideal
+
+- Mille Saisons (Burgess Hill, since 2014): silk scrunchies, bows, headbands, eye masks; CH Active 09029357, CS 11 May 2026; many colour options, range probably over 30
+- Bliss Botanicals (Wiltshire): small-batch Bliss Balm, soaps, skincare on Faire; no company found, no dated activity
 
 ## Skipped (and why)
 
@@ -155,3 +160,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Meg Hawkins (Shropshire): broad range (fudge, home fragrance, stationery), sold via wholesaler Widdop
 - Victoria Eggs, Carrie Elspeth: established firms (since 2011 / 2003) with broad ranges
 - Marigold Charms: Companies House shows accounts overdue
+- Freckleface Home Fragrance: stocked in 600+ shops, large scent range
+- Sting In The Tail (Ulverston): mostly garden tools, soap is a side line
+- Elves and Fairies (Wimborne): company formed Dec 2025, no filings or reviews yet, too small
+- Deryn Wen Gifts: matching company has an active strike-off proposal and overdue filings

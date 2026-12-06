@@ -16,6 +16,8 @@ Curator Natural Skincare, Lovendu, The Productivity Method, With Lyberty, Univer
 - The Stirling Candle Company: THE STIRLING CANDLE COMPANY LTD (SC759960), dissolved 17 Nov 2026
 - Skyn Bakery: SKYN BAKERY LTD (13050235), dissolved 25 Aug 2026
 - Grizzly Adam: GRIZZLY ADAM LTD (12671670), dissolved 14 May 2024
+- Chalke Valley Soaps (Salisbury, still on NOTHS): CHALKE VALLEY SOAPS LTD (14105829) dissolved 22 Sep 2026
+- Go All Natural (deodorant balm, still on NOTHS): GO ALL NATURAL LTD (13557904) dissolved Sep 2024
 - Popmask (self-warming eye masks, Failsworth, still on Faire): POPMASK LTD (14532672) in LIQUIDATION since Aug 2026
 - Beefayre (beeswax skincare, still listed at Autumn Fair): BEEFAYRE LIMITED (08064791) in LIQUIDATION since Jun 2024
 - House of Lady Muck (HOLM, East London skincare, still on Faire): company dissolved May 2023
@@ -73,6 +75,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-04 | Neon Magpie | neon-magpie.co.uk | "Tiny Town" vegan miniature-building soaps, £8.50, illustrated packaging (Livingston, Scotland; founder Megan Hicklin). CH Active SC910161, incorporated 25 Nov 2026; Gift of the Year 2026 finalist (May 2026) |
 | 2026-12-05 | Zesty Lemons London | (NOTHS / Creoate) | Refillable/ceramic candles, Carnival collection, votives; mother-and-son (Much Hadham, Herts). CH Active 13012552, CS 24 Nov 2026; Gift of the Year 2026 winner (Sep 2026) |
 | 2026-12-05 | Newt London | (NOTHS / Faire) | Scrunchies and twist headbands from recycled-plastic fabric, made in UK (founder Natalie Newton). CH Active 11983340, office change 10 Nov 2026 |
+| 2026-12-06 | The Natural Deodorant Co | naturaldeoco.com | Natural deodorant balms (Clean/Active lines, minis), Essex, small team since 2015 (Laurie & Brett Sanders). CH Active 09505635, accounts filed 9 Nov 2026; own Superdrug marketplace shop |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -104,6 +107,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - Mille Saisons (Burgess Hill, since 2014): silk scrunchies, bows, headbands, eye masks; CH Active 09029357, CS 11 May 2026; many colour options, range probably over 30
 - Bliss Botanicals (Wiltshire): small-batch Bliss Balm, soaps, skincare on Faire; no company found, no dated activity
+
+- Banks-Lyon Botanical (Lancashire, founder Georgina Banks-Lyon): bath soak bars, salts, soaps, oils, small batches; on NOTHS/Green Tulip/Izzybee; no company or dated 2026 activity found. LOCAL-ish, worth a manual Instagram check
+- The Bridgefield Candle Company (founder Georgie): soy candles, Faire + Spring Fair exhibitor; no company match, no dated activity
 
 ## Skipped (and why)
 
@@ -164,3 +170,4 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Sting In The Tail (Ulverston): mostly garden tools, soap is a side line
 - Elves and Fairies (Wimborne): company formed Dec 2025, no filings or reviews yet, too small
 - Deryn Wen Gifts: matching company has an active strike-off proposal and overdue filings
+- Bramblewood Soap Co (Dorset), The Lane Natural Skincare Co, Battle Green, Haoma: no confident active company match

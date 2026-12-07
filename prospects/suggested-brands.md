@@ -111,6 +111,11 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Banks-Lyon Botanical (Lancashire, founder Georgina Banks-Lyon): bath soak bars, salts, soaps, oils, small batches; on NOTHS/Green Tulip/Izzybee; no company or dated 2026 activity found. LOCAL-ish, worth a manual Instagram check
 - The Bridgefield Candle Company (founder Georgie): soy candles, Faire + Spring Fair exhibitor; no company match, no dated activity
 
+- Lyonsleaf (Mendip Hills, Somerset; Vicky & Ben Lyons, herb farm): award-winning Beauty Balm + small natural skincare range; CH Active 09749596, newest filing CS 28 Apr 2026; ~17 Trustpilot reviews; no dated activity after April
+- Little Moments Melts (Welsh Borders, family-run): new company 16946852 (Jan 2026), accounts May 2026; 18 fragrances across melts, candles, diffusers, sprays, lotions, so range probably over 30
+- Arbrook Candles (Claygate, Surrey): ~99 Trustpilot reviews incl. May/June 2026, but ARBROOK LTD shows a filing overdue and a strike-off notice (Apr 2026, later discontinued)
+- The Pouring Shed (Torfaen, South Wales; Lee & Catherine): soy candles, melts, diffusers, washes on NOTHS; no company match, no dated activity
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -171,3 +176,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Elves and Fairies (Wimborne): company formed Dec 2025, no filings or reviews yet, too small
 - Deryn Wen Gifts: matching company has an active strike-off proposal and overdue filings
 - Bramblewood Soap Co (Dorset), The Lane Natural Skincare Co, Battle Green, Haoma: no confident active company match
+- Sweet Bee Organics (Frome): ~100 staff, £23M revenue, too big
+- Skye Candles: own shops across Scotland, 200+ outlets; company filing dormant accounts
+- Brackenbury Candles, Bonnie Glow, Candelle & Co, Wild Rising Skincare, Norfolk Doggy Deli, Wildcrofts: no confident company match or no info found

@@ -76,6 +76,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-05 | Zesty Lemons London | (NOTHS / Creoate) | Refillable/ceramic candles, Carnival collection, votives; mother-and-son (Much Hadham, Herts). CH Active 13012552, CS 24 Nov 2026; Gift of the Year 2026 winner (Sep 2026) |
 | 2026-12-05 | Newt London | (NOTHS / Faire) | Scrunchies and twist headbands from recycled-plastic fabric, made in UK (founder Natalie Newton). CH Active 11983340, office change 10 Nov 2026 |
 | 2026-12-06 | The Natural Deodorant Co | naturaldeoco.com | Natural deodorant balms (Clean/Active lines, minis), Essex, small team since 2015 (Laurie & Brett Sanders). CH Active 09505635, accounts filed 9 Nov 2026; own Superdrug marketplace shop |
+| 2026-12-08 | Lyonsleaf | lyonsleaf.co.uk | Herbal natural skincare: Beauty Balm, calendula cream, foot balm, masks (Mendip Hills, Somerset; Vicky & Ben Lyons). CH Active 09749596, CS 28 Apr 2026; Green Parent Natural Beauty Awards 2026 Gold + 2 Silvers (published 15 Jul 2026) |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -111,10 +112,11 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Banks-Lyon Botanical (Lancashire, founder Georgina Banks-Lyon): bath soak bars, salts, soaps, oils, small batches; on NOTHS/Green Tulip/Izzybee; no company or dated 2026 activity found. LOCAL-ish, worth a manual Instagram check
 - The Bridgefield Candle Company (founder Georgie): soy candles, Faire + Spring Fair exhibitor; no company match, no dated activity
 
-- Lyonsleaf (Mendip Hills, Somerset; Vicky & Ben Lyons, herb farm): award-winning Beauty Balm + small natural skincare range; CH Active 09749596, newest filing CS 28 Apr 2026; ~17 Trustpilot reviews; no dated activity after April
 - Little Moments Melts (Welsh Borders, family-run): new company 16946852 (Jan 2026), accounts May 2026; 18 fragrances across melts, candles, diffusers, sprays, lotions, so range probably over 30
 - Arbrook Candles (Claygate, Surrey): ~99 Trustpilot reviews incl. May/June 2026, but ARBROOK LTD shows a filing overdue and a strike-off notice (Apr 2026, later discontinued)
 - The Pouring Shed (Torfaen, South Wales; Lee & Catherine): soy candles, melts, diffusers, washes on NOTHS; no company match, no dated activity
+
+- The Stable Soap Company (founded 2023, soaps made in a Georgian cellar): Theo Paphitis #SBS winner shown at Spring Fair Feb 2026; no company found, nothing dated after Feb 2026
 
 ## Skipped (and why)
 
@@ -179,3 +181,4 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Sweet Bee Organics (Frome): ~100 staff, £23M revenue, too big
 - Skye Candles: own shops across Scotland, 200+ outlets; company filing dormant accounts
 - Brackenbury Candles, Bonnie Glow, Candelle & Co, Wild Rising Skincare, Norfolk Doggy Deli, Wildcrofts: no confident company match or no info found
+- Hubble & Bubble (Crawley): broad mix (bath bombs, fragrance cards, CBD) plus white-label supply

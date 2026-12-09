@@ -77,6 +77,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-05 | Newt London | (NOTHS / Faire) | Scrunchies and twist headbands from recycled-plastic fabric, made in UK (founder Natalie Newton). CH Active 11983340, office change 10 Nov 2026 |
 | 2026-12-06 | The Natural Deodorant Co | naturaldeoco.com | Natural deodorant balms (Clean/Active lines, minis), Essex, small team since 2015 (Laurie & Brett Sanders). CH Active 09505635, accounts filed 9 Nov 2026; own Superdrug marketplace shop |
 | 2026-12-08 | Lyonsleaf | lyonsleaf.co.uk | Herbal natural skincare: Beauty Balm, calendula cream, foot balm, masks (Mendip Hills, Somerset; Vicky & Ben Lyons). CH Active 09749596, CS 28 Apr 2026; Green Parent Natural Beauty Awards 2026 Gold + 2 Silvers (published 15 Jul 2026) |
+| 2026-12-09 | Skär Organics | skarorganics.com | Certified-organic beeswax candles (pillars, dinner, tapers, votives) + scented organic candles (Leeds; Fraser & Chloë Malyk). CH Active 11356283, CS 1 Jul 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -117,6 +118,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - The Pouring Shed (Torfaen, South Wales; Lee & Catherine): soy candles, melts, diffusers, washes on NOTHS; no company match, no dated activity
 
 - The Stable Soap Company (founded 2023, soaps made in a Georgian cellar): Theo Paphitis #SBS winner shown at Spring Fair Feb 2026; no company found, nothing dated after Feb 2026
+
+- The Flora Lab (Haversham, Bucks): candles, melts, diffusers, room perfume; ~215 Trustpilot reviews, 60 stockists, Gift of the Year 2026 entry; CH Active 13268342 but newest filing Mar 2026; range likely 30-40
+- Kyrra (Wingate, County Durham; founder Ben): natural luxury candles; Beauty Shortlist Eco Award Apr 2026; CH Active 15710087, newest filing May 2026
 
 ## Skipped (and why)
 
@@ -182,3 +186,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Skye Candles: own shops across Scotland, 200+ outlets; company filing dormant accounts
 - Brackenbury Candles, Bonnie Glow, Candelle & Co, Wild Rising Skincare, Norfolk Doggy Deli, Wildcrofts: no confident company match or no info found
 - Hubble & Bubble (Crawley): broad mix (bath bombs, fragrance cards, CBD) plus white-label supply
+- Little Karma Co (Aylesbury): mostly personalised candles
+- The Organic Candle Company (Hitchin): dormant accounts, strike-off action earlier in 2026
+- The Potion Masters: matching company has a strike-off application (Oct 2026)

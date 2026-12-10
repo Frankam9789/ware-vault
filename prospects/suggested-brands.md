@@ -16,6 +16,7 @@ Curator Natural Skincare, Lovendu, The Productivity Method, With Lyberty, Univer
 - The Stirling Candle Company: THE STIRLING CANDLE COMPANY LTD (SC759960), dissolved 17 Nov 2026
 - Skyn Bakery: SKYN BAKERY LTD (13050235), dissolved 25 Aug 2026
 - Grizzly Adam: GRIZZLY ADAM LTD (12671670), dissolved 14 May 2024
+- Grub Club (insect dog treats, Lichfield): GRUB CLUB LIMITED (11760358) has an active strike-off proposal and overdue filings
 - Chalke Valley Soaps (Salisbury, still on NOTHS): CHALKE VALLEY SOAPS LTD (14105829) dissolved 22 Sep 2026
 - Go All Natural (deodorant balm, still on NOTHS): GO ALL NATURAL LTD (13557904) dissolved Sep 2024
 - Popmask (self-warming eye masks, Failsworth, still on Faire): POPMASK LTD (14532672) in LIQUIDATION since Aug 2026
@@ -78,6 +79,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-06 | The Natural Deodorant Co | naturaldeoco.com | Natural deodorant balms (Clean/Active lines, minis), Essex, small team since 2015 (Laurie & Brett Sanders). CH Active 09505635, accounts filed 9 Nov 2026; own Superdrug marketplace shop |
 | 2026-12-08 | Lyonsleaf | lyonsleaf.co.uk | Herbal natural skincare: Beauty Balm, calendula cream, foot balm, masks (Mendip Hills, Somerset; Vicky & Ben Lyons). CH Active 09749596, CS 28 Apr 2026; Green Parent Natural Beauty Awards 2026 Gold + 2 Silvers (published 15 Jul 2026) |
 | 2026-12-09 | Skär Organics | skarorganics.com | Certified-organic beeswax candles (pillars, dinner, tapers, votives) + scented organic candles (Leeds; Fraser & Chloë Malyk). CH Active 11356283, CS 1 Jul 2026 |
+| 2026-12-10 | The Muzzle Movement | themuzzlemovement.com | Comfortable named-size dog muzzles (~10 sizes), founder Clara, started in her spare room (Bucks). CH Active 14652453, accounts filed 8 Oct 2026, office change 9 Dec 2026; made-to-order size shipping Sep 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -189,3 +191,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Little Karma Co (Aylesbury): mostly personalised candles
 - The Organic Candle Company (Hitchin): dormant accounts, strike-off action earlier in 2026
 - The Potion Masters: matching company has a strike-off application (Oct 2026)
+- Evolve Organic Beauty (St Albans): sold in 45+ countries, 100+ awards, too big
+- Dougie's Pets (Leeds): raw/frozen dog food, not shelf-stable
+- We.Pet (Haywards Heath): a distributor to the pet trade, not a maker

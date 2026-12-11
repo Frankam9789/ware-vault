@@ -124,6 +124,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - The Flora Lab (Haversham, Bucks): candles, melts, diffusers, room perfume; ~215 Trustpilot reviews, 60 stockists, Gift of the Year 2026 entry; CH Active 13268342 but newest filing Mar 2026; range likely 30-40
 - Kyrra (Wingate, County Durham; founder Ben): natural luxury candles; Beauty Shortlist Eco Award Apr 2026; CH Active 15710087, newest filing May 2026
 
+- Candle Collective UK (Liverpool, founder Carol, since 2018): soy candles, wax melts, burners, reed diffusers; on Creoate wholesale; no company found; newest dated item an Apr 2026 supplier interview. LOCAL, worth a manual Instagram check
+- AlwaysMelting (Shrewsbury, Etsy, owner Louise): hand-poured soy wax melts, ~6,500 Etsy sales, 5.0 rating; no company; listing last updated Mar 2026; scent range not checked
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -194,3 +197,4 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Evolve Organic Beauty (St Albans): sold in 45+ countries, 100+ awards, too big
 - Dougie's Pets (Leeds): raw/frozen dog food, not shelf-stable
 - We.Pet (Haywards Heath): a distributor to the pet trade, not a maker
+- The Little Wax Pantry: only 3 reviews, too small (its company match, The Little Green Pantry Ltd, is dissolved and probably unrelated)

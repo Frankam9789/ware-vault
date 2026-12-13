@@ -132,6 +132,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Candle Collective UK (Liverpool, founder Carol, since 2018): soy candles, wax melts, burners, reed diffusers; on Creoate wholesale; no company found; newest dated item an Apr 2026 supplier interview. LOCAL, worth a manual Instagram check
 - AlwaysMelting (Shrewsbury, Etsy, owner Louise): hand-poured soy wax melts, ~6,500 Etsy sales, 5.0 rating; no company; listing last updated Mar 2026; scent range not checked
 
+- every nook (Newark-on-Trent, Notts; owner Emma): soy candles in 3 sizes, wax melts, diffusers, candle workshops; ~65 Trustpilot reviews (4.8), stockist Nobody's Child; no company found and no dated 2026 activity
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -206,3 +208,5 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Nordic Muse (Manchester, Tib St): mainly a multi-brand shop; own jewellery range likely too large
 - Lou Lou's Wax Melts, Love2melt, Miss Jules Melts, Scent Sisters, Pick n Melt, Northumberland Candle Co: no active company match (several matches dissolved)
 - Tabitha Eve: retail company liquidated 2022
+- Heyland & Whittle: now a 'Soap and Herbal Merchants' company at 'The Fragrance House', Letchworth, with new directors (2025-26); looks like part of a larger fragrance business
+- Brave Scottish Gifts, Gillian Kyle, Bohemia Design, The Wee Loft: broad gift/homeware ranges or made to order

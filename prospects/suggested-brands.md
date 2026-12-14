@@ -85,6 +85,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-10 | The Muzzle Movement | themuzzlemovement.com | Comfortable named-size dog muzzles (~10 sizes), founder Clara, started in her spare room (Bucks). CH Active 14652453, accounts filed 8 Oct 2026, office change 9 Dec 2026; made-to-order size shipping Sep 2026 |
 | 2026-12-12 | Ritual Spirit | (Faire) | Soy wax candles incl. seasonal/novelty shapes; own Liverpool city-centre kiosk, store and showroom. CH Active 14998809 (Bootle), CS 20 Jul 2026 |
 | 2026-12-12 | Crafted Gifts Atelier | (Faire / Ankorstore) | Hand-poured soy candles, couple-run small workshop (Northampton); Ankorstore says ships in 6-10 days. CH Active 14390709, CS 22 Sep 2026 |
+| 2026-12-14 | Willow & Blossom Botanicals | (Creoate / ClassBento) | Botanical soy candles, melts and gift sets, hand-poured by Kirsty & Michael (Liverpool / West Kirby); stockists incl. Strawberry Field shop. No company found (sole trader?); ran a workshop 11 Dec 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -133,6 +134,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - AlwaysMelting (Shrewsbury, Etsy, owner Louise): hand-poured soy wax melts, ~6,500 Etsy sales, 5.0 rating; no company; listing last updated Mar 2026; scent range not checked
 
 - every nook (Newark-on-Trent, Notts; owner Emma): soy candles in 3 sizes, wax melts, diffusers, candle workshops; ~65 Trustpilot reviews (4.8), stockist Nobody's Child; no company found and no dated 2026 activity
+
+- Botanical Bloom Apothecary (Liverpool, family-run since 2022): small-batch botanical products on Faire/Creoate; no company match, no dated activity
 
 ## Skipped (and why)
 
@@ -210,3 +213,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Tabitha Eve: retail company liquidated 2022
 - Heyland & Whittle: now a 'Soap and Herbal Merchants' company at 'The Fragrance House', Letchworth, with new directors (2025-26); looks like part of a larger fragrance business
 - Brave Scottish Gifts, Gillian Kyle, Bohemia Design, The Wee Loft: broad gift/homeware ranges or made to order
+- The Soap Shack (Cleethorpes, Helen Watson): refill shop for liquids (shampoo, laundry, cleaning), not a fit
+- The Shrubbery Soaps (Shrewsbury): newest reviews 2021, Ankorstore page says 'coming soon', looks dormant
+- Tortware, Anna Spurling Design, The Curly Thread Company: no company match; hair accessories, not checked further

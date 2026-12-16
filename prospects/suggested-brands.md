@@ -19,6 +19,7 @@ Curator Natural Skincare, Lovendu, The Productivity Method, With Lyberty, Univer
 - Manchester Home & Living (candles, still on Faire): MANCHESTER HOME LIVING LIMITED (16632229, Oldham) dissolved 3 Mar 2026
 - The Manchester Soap Company (still on Faire): THE MANCHESTER SOAP COMPANY LTD (12892948, Rochdale) dissolved 7 Oct 2025
 - The WaxyWax (wax melts, Trustpilot thewaxywax.com): WAXYWAXMELTS LTD (14983729, Preston) dissolved Dec 2024, likely the same brand
+- Esscentualcandles (Scottish Borders/Cumbria): ESSCENTUALCANDLES LTD (SC538075) has an active strike-off proposal (Sep 2026)
 - Grub Club (insect dog treats, Lichfield): GRUB CLUB LIMITED (11760358) has an active strike-off proposal and overdue filings
 - Chalke Valley Soaps (Salisbury, still on NOTHS): CHALKE VALLEY SOAPS LTD (14105829) dissolved 22 Sep 2026
 - Go All Natural (deodorant balm, still on NOTHS): GO ALL NATURAL LTD (13557904) dissolved Sep 2024
@@ -87,6 +88,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-12 | Crafted Gifts Atelier | (Faire / Ankorstore) | Hand-poured soy candles, couple-run small workshop (Northampton); Ankorstore says ships in 6-10 days. CH Active 14390709, CS 22 Sep 2026 |
 | 2026-12-14 | Willow & Blossom Botanicals | (Creoate / ClassBento) | Botanical soy candles, melts and gift sets, hand-poured by Kirsty & Michael (Liverpool / West Kirby); stockists incl. Strawberry Field shop. No company found (sole trader?); ran a workshop 11 Dec 2026 |
 | 2026-12-15 | Cedar (Cedar Home Fragrance / Cedar Lifestyle) | (Faire / Lifestory) | Hand-poured rapeseed-coconut candles with refill scheme, diffusers, essential oil blends; founder Lizzy, aromatherapist, since 2018 (Manchester; workshops at Form, Northern Quarter). CH Active 13220987 (Pollard Yard, M40), accounts 26 Nov 2026; ClassBento reviews Nov 2026 |
+| 2026-12-16 | Fieldfare Candle Company | (Visit Telford / Maws Craft Centre) | Home fragrance/candles, husband-and-wife, own production workshop + shop at Maws Craft Centre, Ironbridge Gorge (since 2019). CH Active 13096778, accounts filed 24 Nov 2026, CS Jul 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -137,6 +139,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - every nook (Newark-on-Trent, Notts; owner Emma): soy candles in 3 sizes, wax melts, diffusers, candle workshops; ~65 Trustpilot reviews (4.8), stockist Nobody's Child; no company found and no dated 2026 activity
 
 - Botanical Bloom Apothecary (Liverpool, family-run since 2022): small-batch botanical products on Faire/Creoate; no company match, no dated activity
+
+- Caithness Candle Company (Highlands): natural candles + wax melts, refills; no company match, no dated activity
+- More active candle companies from Companies House advanced search (SIC 32990), not yet researched: Sofasoy Candle Co (Stonehaven), Highland Candle Co (Ullapool), One Jar Candle Co (Evesham), Melrose Candle Co (Edinburgh), Wish Upon A Candle (Downham Market), The Candle Grove (Newmarket), The Candle & The Wick (Batley), Osmium Candle Co (Horwich, Bolton), Crep Candle (Radcliffe)
 
 ## Skipped (and why)
 
@@ -219,3 +224,4 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Tortware, Anna Spurling Design, The Curly Thread Company: no company match; hair accessories, not checked further
 - Gwong1 Candle Studio (Manchester): a workshop studio, not a product brand
 - Kindred Fires (Manchester): mostly personalised candles (sister brand of Tiny Stories)
+- Gwong1-style workshop-only studios and venues (Bristol Folk House, Skilled Hands CIC): not product brands

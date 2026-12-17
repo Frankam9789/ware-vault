@@ -89,6 +89,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-14 | Willow & Blossom Botanicals | (Creoate / ClassBento) | Botanical soy candles, melts and gift sets, hand-poured by Kirsty & Michael (Liverpool / West Kirby); stockists incl. Strawberry Field shop. No company found (sole trader?); ran a workshop 11 Dec 2026 |
 | 2026-12-15 | Cedar (Cedar Home Fragrance / Cedar Lifestyle) | (Faire / Lifestory) | Hand-poured rapeseed-coconut candles with refill scheme, diffusers, essential oil blends; founder Lizzy, aromatherapist, since 2018 (Manchester; workshops at Form, Northern Quarter). CH Active 13220987 (Pollard Yard, M40), accounts 26 Nov 2026; ClassBento reviews Nov 2026 |
 | 2026-12-16 | Fieldfare Candle Company | (Visit Telford / Maws Craft Centre) | Home fragrance/candles, husband-and-wife, own production workshop + shop at Maws Craft Centre, Ironbridge Gorge (since 2019). CH Active 13096778, accounts filed 24 Nov 2026, CS Jul 2026 |
+| 2026-12-17 | Sofasoy Candle Co | (VisitAberdeenshire / Press and Journal) | Soy candles hand-poured in small batches, diffusers, some home decor; own shop + workshop in Market Square, Stonehaven (founder Sophie Hammond, since 2020). CH Active SC776265, CS 28 Jul 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -141,7 +142,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Botanical Bloom Apothecary (Liverpool, family-run since 2022): small-batch botanical products on Faire/Creoate; no company match, no dated activity
 
 - Caithness Candle Company (Highlands): natural candles + wax melts, refills; no company match, no dated activity
-- More active candle companies from Companies House advanced search (SIC 32990), not yet researched: Sofasoy Candle Co (Stonehaven), Highland Candle Co (Ullapool), One Jar Candle Co (Evesham), Melrose Candle Co (Edinburgh), Wish Upon A Candle (Downham Market), The Candle Grove (Newmarket), The Candle & The Wick (Batley), Osmium Candle Co (Horwich, Bolton), Crep Candle (Radcliffe)
+- More active candle companies from Companies House advanced search (SIC 32990), not yet researched: Highland Candle Co (Ullapool), One Jar Candle Co (Evesham), Melrose Candle Co (Edinburgh), Wish Upon A Candle (Downham Market), The Candle Grove (Newmarket), The Candle & The Wick (Batley), Osmium Candle Co (Horwich, Bolton), Crep Candle (Radcliffe)
+
+- Make A Wish Candle Company (Manchester M12, NOTHS): sentimental wish-poem candles, cards, necklaces; CH Active 10616745, CS Jun 2026; only ~29 Trustpilot reviews and 1 in the last 12 months. LOCAL, low activity
 
 ## Skipped (and why)
 
@@ -225,3 +228,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Gwong1 Candle Studio (Manchester): a workshop studio, not a product brand
 - Kindred Fires (Manchester): mostly personalised candles (sister brand of Tiny Stories)
 - Gwong1-style workshop-only studios and venues (Bristol Folk House, Skilled Hands CIC): not product brands
+- Isle of Skye Candle Company: 100+ staff, own shops, too big
+- Essence of Harris: company files dormant accounts; brand has shops on Harris/mainland, not checked further
+- Wish Upon A Candle, The Candle Grove, The Candle & The Wick, Melrose/One Jar/Highland Candle Co: no trading brand found online

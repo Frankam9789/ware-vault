@@ -90,6 +90,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-15 | Cedar (Cedar Home Fragrance / Cedar Lifestyle) | (Faire / Lifestory) | Hand-poured rapeseed-coconut candles with refill scheme, diffusers, essential oil blends; founder Lizzy, aromatherapist, since 2018 (Manchester; workshops at Form, Northern Quarter). CH Active 13220987 (Pollard Yard, M40), accounts 26 Nov 2026; ClassBento reviews Nov 2026 |
 | 2026-12-16 | Fieldfare Candle Company | (Visit Telford / Maws Craft Centre) | Home fragrance/candles, husband-and-wife, own production workshop + shop at Maws Craft Centre, Ironbridge Gorge (since 2019). CH Active 13096778, accounts filed 24 Nov 2026, CS Jul 2026 |
 | 2026-12-17 | Sofasoy Candle Co | (VisitAberdeenshire / Press and Journal) | Soy candles hand-poured in small batches, diffusers, some home decor; own shop + workshop in Market Square, Stonehaven (founder Sophie Hammond, since 2020). CH Active SC776265, CS 28 Jul 2026 |
+| 2026-12-18 | Legra | (twentytwentyone stockist) | Cold-process natural soaps + deodorants, family-owned (Leigh-on-Sea, Essex). CH Active 12158069, CS 20 Sep 2026, accounts Apr 2026 |
+| 2026-12-18 | Evergreen Soap Company | (Urban Makers / Faire) | 100% natural vegan palm-oil-free soap bars, family-run (Leigh-on-Sea); made an exclusive range for British Red Cross shop. CH Active 12113881, CS 25 Jul 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -145,6 +147,11 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - More active candle companies from Companies House advanced search (SIC 32990), not yet researched: Highland Candle Co (Ullapool), One Jar Candle Co (Evesham), Melrose Candle Co (Edinburgh), Wish Upon A Candle (Downham Market), The Candle Grove (Newmarket), The Candle & The Wick (Batley), Osmium Candle Co (Horwich, Bolton), Crep Candle (Radcliffe)
 
 - Make A Wish Candle Company (Manchester M12, NOTHS): sentimental wish-poem candles, cards, necklaces; CH Active 10616745, CS Jun 2026; only ~29 Trustpilot reviews and 1 in the last 12 months. LOCAL, low activity
+
+- Laneside Soap Company (Unit 16 The Sidings, Whalley, Clitheroe, ~45 min away): CH Active 14266199, CS Mar 2026; no online presence found. LOCAL, worth a look
+- Melitta Natural Skincare (Sapcote, Leics; founder Melitta Meszaros): CH Active 13112438, accounts Oct 2026; on Creoate; no reviews or range found
+- Buddha & Bubbles (cold-process soap, skincare, candles; founder Sharon; NOTHS/Faire): no confident company match; range looks broad
+- More active firms from CH advanced search (not yet researched): Soap Street (Chichester), Handmaidens Soap Co (Folkestone), Lewis Curzon Skincare (E. Sussex), Sika Skincare (Dorset), Ink of Coco Skincare (Sheffield), Treakle Skincare (Coventry), Ruisseau Skincare (Sheffield, new Sep 2026)
 
 ## Skipped (and why)
 
@@ -231,3 +238,4 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Isle of Skye Candle Company: 100+ staff, own shops, too big
 - Essence of Harris: company files dormant accounts; brand has shops on Harris/mainland, not checked further
 - Wish Upon A Candle, The Candle Grove, The Candle & The Wick, Melrose/One Jar/Highland Candle Co: no trading brand found online
+- The Black Isle Soap Company: no trading brand found online

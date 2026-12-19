@@ -20,6 +20,7 @@ Curator Natural Skincare, Lovendu, The Productivity Method, With Lyberty, Univer
 - The Manchester Soap Company (still on Faire): THE MANCHESTER SOAP COMPANY LTD (12892948, Rochdale) dissolved 7 Oct 2025
 - The WaxyWax (wax melts, Trustpilot thewaxywax.com): WAXYWAXMELTS LTD (14983729, Preston) dissolved Dec 2024, likely the same brand
 - Esscentualcandles (Scottish Borders/Cumbria): ESSCENTUALCANDLES LTD (SC538075) has an active strike-off proposal (Sep 2026)
+- Ink of Coco Skincare (Sheffield): INK OF COCO SKINCARE LTD (11781813) has an active strike-off proposal, overdue filings
 - Grub Club (insect dog treats, Lichfield): GRUB CLUB LIMITED (11760358) has an active strike-off proposal and overdue filings
 - Chalke Valley Soaps (Salisbury, still on NOTHS): CHALKE VALLEY SOAPS LTD (14105829) dissolved 22 Sep 2026
 - Go All Natural (deodorant balm, still on NOTHS): GO ALL NATURAL LTD (13557904) dissolved Sep 2024
@@ -92,6 +93,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-17 | Sofasoy Candle Co | (VisitAberdeenshire / Press and Journal) | Soy candles hand-poured in small batches, diffusers, some home decor; own shop + workshop in Market Square, Stonehaven (founder Sophie Hammond, since 2020). CH Active SC776265, CS 28 Jul 2026 |
 | 2026-12-18 | Legra | (twentytwentyone stockist) | Cold-process natural soaps + deodorants, family-owned (Leigh-on-Sea, Essex). CH Active 12158069, CS 20 Sep 2026, accounts Apr 2026 |
 | 2026-12-18 | Evergreen Soap Company | (Urban Makers / Faire) | 100% natural vegan palm-oil-free soap bars, family-run (Leigh-on-Sea); made an exclusive range for British Red Cross shop. CH Active 12113881, CS 25 Jul 2026 |
+| 2026-12-19 | Seelie Botanics | seelie.co.uk | Tallow skincare, face and beard oils, cleansing balms, candles; Scottish family, sells at markets (Cumbernauld). CH: SEELIE LTD SC884521 Active, incorporated 31 Mar 2026; Trustpilot reviews from 2026 (~10) |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -151,7 +153,10 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Laneside Soap Company (Unit 16 The Sidings, Whalley, Clitheroe, ~45 min away): CH Active 14266199, CS Mar 2026; no online presence found. LOCAL, worth a look
 - Melitta Natural Skincare (Sapcote, Leics; founder Melitta Meszaros): CH Active 13112438, accounts Oct 2026; on Creoate; no reviews or range found
 - Buddha & Bubbles (cold-process soap, skincare, candles; founder Sharon; NOTHS/Faire): no confident company match; range looks broad
-- More active firms from CH advanced search (not yet researched): Soap Street (Chichester), Handmaidens Soap Co (Folkestone), Lewis Curzon Skincare (E. Sussex), Sika Skincare (Dorset), Ink of Coco Skincare (Sheffield), Treakle Skincare (Coventry), Ruisseau Skincare (Sheffield, new Sep 2026)
+- More active firms from CH advanced search (not yet researched): Soap Street (Chichester), Handmaidens Soap Co (Folkestone), Lewis Curzon Skincare (E. Sussex), Treakle Skincare (Coventry, CS Jul 2026, no brand found online), Ruisseau Skincare (Sheffield, new Sep 2026)
+
+- Pyrah&Co / Pyrah Botanicals (North Carlton, Lincoln; founder Isobel; soy wax melts + gift sets, 5% to Parkinson's UK): CH Active 12732168, CS 9 Sep 2026; NOTHS shop showed no products, check if still selling
+- Wax-melt companies near Manchester from CH advanced search, no online brand found yet: Coco Bella Melts (Stalybridge), Bee Kind Melts (Tyldesley), Melia Melts (Lostock, Bolton), By Dora Botanicals (Radcliffe)
 
 ## Skipped (and why)
 
@@ -239,3 +244,4 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Essence of Harris: company files dormant accounts; brand has shops on Harris/mainland, not checked further
 - Wish Upon A Candle, The Candle Grove, The Candle & The Wick, Melrose/One Jar/Highland Candle Co: no trading brand found online
 - The Black Isle Soap Company: no trading brand found online
+- Sika Skincare (Poole): dormant company, overdue filing

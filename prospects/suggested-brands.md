@@ -158,6 +158,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Pyrah&Co / Pyrah Botanicals (North Carlton, Lincoln; founder Isobel; soy wax melts + gift sets, 5% to Parkinson's UK): CH Active 12732168, CS 9 Sep 2026; NOTHS shop showed no products, check if still selling
 - Wax-melt companies near Manchester from CH advanced search, no online brand found yet: Coco Bella Melts (Stalybridge), Bee Kind Melts (Tyldesley), Melia Melts (Lostock, Bolton), By Dora Botanicals (Radcliffe)
 
+- Candle Makery group (Unit 20 Guinness Road, Trafford Park, M17; brands Mischief Candles / 'Hot Wax' NOTHS shop, Kindred Fires, Tiny Stories): CANDLE MAKERY LTD 12313657 shows a filing OVERDUE and new parent GSPD Holdings (Sep 2026); new MISCHIEF CANDLES LIMITED 17418873 formed 25 Aug 2026. Mischief = 5 scents but many slogan labels. LOCAL (15 min) but restructuring; worth watching, not suggested
+- Bisous Bath Luxuries (Widnes), Taylor'd Candle Co (Wallasey), Quinn Candle Co (Crewe), Grace & Balm (Wythenshawe, new Dec 2026): active companies near you, no online brand found yet
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -245,3 +248,5 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Wish Upon A Candle, The Candle Grove, The Candle & The Wick, Melrose/One Jar/Highland Candle Co: no trading brand found online
 - The Black Isle Soap Company: no trading brand found online
 - Sika Skincare (Poole): dormant company, overdue filing
+- The Cornish Seaweed Bath Co (Penzance): ~2,600 Trustpilot reviews, too big
+- Owen Drew (Wirral luxury candles): established, selling internationally, too big

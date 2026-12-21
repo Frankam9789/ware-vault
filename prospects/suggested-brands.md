@@ -161,6 +161,10 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Candle Makery group (Unit 20 Guinness Road, Trafford Park, M17; brands Mischief Candles / 'Hot Wax' NOTHS shop, Kindred Fires, Tiny Stories): CANDLE MAKERY LTD 12313657 shows a filing OVERDUE and new parent GSPD Holdings (Sep 2026); new MISCHIEF CANDLES LIMITED 17418873 formed 25 Aug 2026. Mischief = 5 scents but many slogan labels. LOCAL (15 min) but restructuring; worth watching, not suggested
 - Bisous Bath Luxuries (Widnes), Taylor'd Candle Co (Wallasey), Quinn Candle Co (Crewe), Grace & Balm (Wythenshawe, new Dec 2026): active companies near you, no online brand found yet
 
+- Soomish (soomish.co; Simon, Coalville, Leicestershire; soy candles in refillable stoneware pots, refills, reed diffusers; NOTHS, Creoate, Country Living shop; founded 2019): small, tidy range, but no Ltd company found and no dated sign of life found (21 Dec). Check Instagram before suggesting
+- Bird at Home (Wood Street Village, Guildford; refillable candles, wax melts, diffusers; NOTHS, Faire, ClassBento workshops): ~39 products on NOTHS, over the range rule; no company match (21 Dec)
+- Kitchen Scents (Lucy, Little Somerford, Wiltshire; soy candles + wax melts on NOTHS): no company found, no dated sign of life (21 Dec)
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -250,3 +254,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Sika Skincare (Poole): dormant company, overdue filing
 - The Cornish Seaweed Bath Co (Penzance): ~2,600 Trustpilot reviews, too big
 - Owen Drew (Wirral luxury candles): established, selling internationally, too big
+- Selfmade Candle: SELFMADE CANDLE LTD dissolved 27 May 2025 (21 Dec)
+- Laneside Soap Company (Whalley) and The Black Isle Soap Company: re-checked 21 Dec, still no trading brand online
+- 'Hound' pet-care companies from CH (Snootiful Hound, Hound and Heritage, The Polished Hound, Humble Hound, Noble Hound Naturals): groomers or no online shop (21 Dec)
+- Aroma Wax Melt Ltd (Wisbech, new May 2026): no brand found online (21 Dec)

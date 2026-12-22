@@ -94,6 +94,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-18 | Legra | (twentytwentyone stockist) | Cold-process natural soaps + deodorants, family-owned (Leigh-on-Sea, Essex). CH Active 12158069, CS 20 Sep 2026, accounts Apr 2026 |
 | 2026-12-18 | Evergreen Soap Company | (Urban Makers / Faire) | 100% natural vegan palm-oil-free soap bars, family-run (Leigh-on-Sea); made an exclusive range for British Red Cross shop. CH Active 12113881, CS 25 Jul 2026 |
 | 2026-12-19 | Seelie Botanics | seelie.co.uk | Tallow skincare, face and beard oils, cleansing balms, candles; Scottish family, sells at markets (Cumbernauld). CH: SEELIE LTD SC884521 Active, incorporated 31 Mar 2026; Trustpilot reviews from 2026 (~10) |
+| 2026-12-22 | Raven Botanicals | ravenbotanicals.com | Plant-based skincare (serums, facial oils, lip balms), handmade in small batches by sisters Arabella & Charlotte Harvey (Gifford / Haddington, East Lothian); Faire, Holland & Barrett. CH Active SC685527, CS Jan 2026 (accounts due 31 Dec 2026); in Archerfield Walled Garden skincare range, East Lothian Courier Dec 2026 |
+| 2026-12-22 | Seilich (Seilich Botanicals) | seilich.co.uk | Meadow-grown skincare (face oil, lip balm, micellar water, face mist) + herbal teas; botanist Dr Sally Gouldstone (Rosemains Steading, Pathhead, Midlothian); stockists incl. RBGE shop, Burford, Green Tulip, Faire. CH Active SC613333, accounts 27 Nov 2026, CS 12 Nov 2026; Archerfield range Dec 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -118,7 +120,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Amaura London (diffusers; Amaura Ltd, Milton Keynes): CH Active, newest filing May 2026
 
 - UnderSky (outdoor activity cards for kids, ~£10): GOTY 2026 finalist; UNDERSKY LTD (Ayr) match unconfirmed
-- Raven Botanicals (Haddington, Scotland): CH Active SC685527, newest filing Jan 2026
 - Made For Life Organics (Newquay): CH Active, established since 2007, probably bigger
 
 - Jacwicks Design (Houghton le Spring, Sunderland; founder Ruth Jacobs): "Pet Perch" pet mat, GOTY 2026 finalist; CH Active 11363699, CS 22 May 2026; mats are bulkier than ideal
@@ -164,6 +165,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Soomish (soomish.co; Simon, Coalville, Leicestershire; soy candles in refillable stoneware pots, refills, reed diffusers; NOTHS, Creoate, Country Living shop; founded 2019): small, tidy range, but no Ltd company found and no dated sign of life found (21 Dec). Check Instagram before suggesting
 - Bird at Home (Wood Street Village, Guildford; refillable candles, wax melts, diffusers; NOTHS, Faire, ClassBento workshops): ~39 products on NOTHS, over the range rule; no company match (21 Dec)
 - Kitchen Scents (Lucy, Little Somerford, Wiltshire; soy candles + wax melts on NOTHS): no company found, no dated sign of life (21 Dec)
+
+- The Bermondsey Candle Co (triplet brothers, Bermondsey; soy candles, reed diffusers, mini trio; ~15 items on Faire; says it has 2 shops in SE London): CH Active 14500859, accounts 21 Oct 2026, CS 8 Oct 2026; but no website/reviews found and Faire cache dated 2025 (22 Dec)
+- Moonshine Candle Co (Catherine, Kirkwall, Orkney; candles, melts, diffusers, minis, soap, balms + workshops; Faire, Alison Moore shop): CH Active SC851548, accounts Aug 2026; range probably over 30, no dated trading sign found (22 Dec)
 
 ## Skipped (and why)
 
@@ -258,3 +262,5 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Laneside Soap Company (Whalley) and The Black Isle Soap Company: re-checked 21 Dec, still no trading brand online
 - 'Hound' pet-care companies from CH (Snootiful Hound, Hound and Heritage, The Polished Hound, Humble Hound, Noble Hound Naturals): groomers or no online shop (21 Dec)
 - Aroma Wax Melt Ltd (Wisbech, new May 2026): no brand found online (21 Dec)
+- Fuarain Skincare (Aberdeen/Ballater): sister company of Deeside Water (bottler since 1996), has its parent's set-up (22 Dec)
+- Stashy Scrunchie (West Kirby), Nunthorpe Wax Co, Many Doodles Natural Treats, Tweeds Treats: active companies, no brand found online (22 Dec)

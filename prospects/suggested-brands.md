@@ -96,6 +96,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-19 | Seelie Botanics | seelie.co.uk | Tallow skincare, face and beard oils, cleansing balms, candles; Scottish family, sells at markets (Cumbernauld). CH: SEELIE LTD SC884521 Active, incorporated 31 Mar 2026; Trustpilot reviews from 2026 (~10) |
 | 2026-12-22 | Raven Botanicals | ravenbotanicals.com | Plant-based skincare (serums, facial oils, lip balms), handmade in small batches by sisters Arabella & Charlotte Harvey (Gifford / Haddington, East Lothian); Faire, Holland & Barrett. CH Active SC685527, CS Jan 2026 (accounts due 31 Dec 2026); in Archerfield Walled Garden skincare range, East Lothian Courier Dec 2026 |
 | 2026-12-22 | Seilich (Seilich Botanicals) | seilich.co.uk | Meadow-grown skincare (face oil, lip balm, micellar water, face mist) + herbal teas; botanist Dr Sally Gouldstone (Rosemains Steading, Pathhead, Midlothian); stockists incl. RBGE shop, Burford, Green Tulip, Faire. CH Active SC613333, accounts 27 Nov 2026, CS 12 Nov 2026; Archerfield range Dec 2026 |
+| 2026-12-23 | Soap Folk | (NOTHS / Green Tulip) | Handmade cold-process soap bars, travel soap sets, eye pillows, bath cubes; founder Fiona (Inchbrook Mills, Stroud). Stockists incl. National Trust, RSPB, Woodland Trust shops. CH Active 13703069, CS 2 Dec 2026, accounts Jul 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -154,7 +155,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Laneside Soap Company (Unit 16 The Sidings, Whalley, Clitheroe, ~45 min away): CH Active 14266199, CS Mar 2026; no online presence found. LOCAL, worth a look
 - Melitta Natural Skincare (Sapcote, Leics; founder Melitta Meszaros): CH Active 13112438, accounts Oct 2026; on Creoate; no reviews or range found
 - Buddha & Bubbles (cold-process soap, skincare, candles; founder Sharon; NOTHS/Faire): no confident company match; range looks broad
-- More active firms from CH advanced search (not yet researched): Soap Street (Chichester), Handmaidens Soap Co (Folkestone), Lewis Curzon Skincare (E. Sussex), Treakle Skincare (Coventry, CS Jul 2026, no brand found online), Ruisseau Skincare (Sheffield, new Sep 2026)
+- More active firms from CH advanced search (not yet researched): Treakle Skincare (Coventry, CS Jul 2026, no brand found online), Ruisseau Skincare (Sheffield, new Sep 2026)
 
 - Pyrah&Co / Pyrah Botanicals (North Carlton, Lincoln; founder Isobel; soy wax melts + gift sets, 5% to Parkinson's UK): CH Active 12732168, CS 9 Sep 2026; NOTHS shop showed no products, check if still selling
 - Wax-melt companies near Manchester from CH advanced search, no online brand found yet: Coco Bella Melts (Stalybridge), Bee Kind Melts (Tyldesley), Melia Melts (Lostock, Bolton), By Dora Botanicals (Radcliffe)
@@ -168,6 +169,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - The Bermondsey Candle Co (triplet brothers, Bermondsey; soy candles, reed diffusers, mini trio; ~15 items on Faire; says it has 2 shops in SE London): CH Active 14500859, accounts 21 Oct 2026, CS 8 Oct 2026; but no website/reviews found and Faire cache dated 2025 (22 Dec)
 - Moonshine Candle Co (Catherine, Kirkwall, Orkney; candles, melts, diffusers, minis, soap, balms + workshops; Faire, Alison Moore shop): CH Active SC851548, accounts Aug 2026; range probably over 30, no dated trading sign found (22 Dec)
+
+- Wee Joys (Edinburgh; handmade scrunchies, alice bands, headbands in Japanese fabric; Faire, John Lewis Edinburgh pop-ups, Luxlife awards 2023/24): old WEE JOYS company struck off 2022 (now sole trader?), newest dated activity 2025 (23 Dec)
+- Earth Remedies (Loxton, Somerset; aromatherapy skincare + workshops/retreats; Bath Christmas Market 2025): CH Active 15496489, accounts 25 Nov 2026; no 2026 trading sign found, partly workshop-led (23 Dec)
 
 ## Skipped (and why)
 
@@ -264,3 +268,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Aroma Wax Melt Ltd (Wisbech, new May 2026): no brand found online (21 Dec)
 - Fuarain Skincare (Aberdeen/Ballater): sister company of Deeside Water (bottler since 1996), has its parent's set-up (22 Dec)
 - Stashy Scrunchie (West Kirby), Nunthorpe Wax Co, Many Doodles Natural Treats, Tweeds Treats: active companies, no brand found online (22 Dec)
+- The Hampshire Soap Company: company dissolved after strike-off application Jun 2023 (23 Dec)
+- Bath Christmas Market 2025 stallholders with no company/brand found: Mahoney Candles (Yeovil), Glass Garden Studio (actually glass gifts), Planted Skincare (companies dissolved) (23 Dec)
+- CH advanced-search names with no brand online: Bear Tree Apothecary, Thistle and Rose Natural Skincare, Soap Street, Handmaidens Soap Co, Lewis Curzon Skincare (23 Dec)

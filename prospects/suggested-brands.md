@@ -97,6 +97,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-22 | Raven Botanicals | ravenbotanicals.com | Plant-based skincare (serums, facial oils, lip balms), handmade in small batches by sisters Arabella & Charlotte Harvey (Gifford / Haddington, East Lothian); Faire, Holland & Barrett. CH Active SC685527, CS Jan 2026 (accounts due 31 Dec 2026); in Archerfield Walled Garden skincare range, East Lothian Courier Dec 2026 |
 | 2026-12-22 | Seilich (Seilich Botanicals) | seilich.co.uk | Meadow-grown skincare (face oil, lip balm, micellar water, face mist) + herbal teas; botanist Dr Sally Gouldstone (Rosemains Steading, Pathhead, Midlothian); stockists incl. RBGE shop, Burford, Green Tulip, Faire. CH Active SC613333, accounts 27 Nov 2026, CS 12 Nov 2026; Archerfield range Dec 2026 |
 | 2026-12-23 | Soap Folk | (NOTHS / Green Tulip) | Handmade cold-process soap bars, travel soap sets, eye pillows, bath cubes; founder Fiona (Inchbrook Mills, Stroud). Stockists incl. National Trust, RSPB, Woodland Trust shops. CH Active 13703069, CS 2 Dec 2026, accounts Jul 2026 |
+| 2026-12-24 | Embers & Roots | (NOTHS: notonthehighstreet.com/embersandroots) | Soy candles (incl. message/gift candles), reed diffusers, wax melts; family business with woodland workshop at Woolley, Wakefield (~1 hr away). CH Active 11324855, accounts filed 4 Dec 2026, CS Mar 2026; NOTHS 1.3K+ orders, 4.7/5, 1-3 day processing. Range size not confirmed |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -172,6 +173,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - Wee Joys (Edinburgh; handmade scrunchies, alice bands, headbands in Japanese fabric; Faire, John Lewis Edinburgh pop-ups, Luxlife awards 2023/24): old WEE JOYS company struck off 2022 (now sole trader?), newest dated activity 2025 (23 Dec)
 - Earth Remedies (Loxton, Somerset; aromatherapy skincare + workshops/retreats; Bath Christmas Market 2025): CH Active 15496489, accounts 25 Nov 2026; no 2026 trading sign found, partly workshop-led (23 Dec)
+
+- By The Pines (Simona & Sean, Southport, ~45 min; soy candles + wax melts with wood wicks; NOTHS; featured in Your Home magazine): no company found (AMONG THE PINES Ltd is unrelated), no dated sign of life found (24 Dec). LOCAL, worth a look
+- Littlemore Candle Company (Molly Stevenson, Cassington, Oxfordshire; crystal candles, tealights, wax melts, diffusers): CH Active 11196822, CS Jun 2026; exhibits at Top Drawer and Glee, files full accounts, crystal variants likely push range over 30 (24 Dec)
 
 ## Skipped (and why)
 
@@ -271,3 +275,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - The Hampshire Soap Company: company dissolved after strike-off application Jun 2023 (23 Dec)
 - Bath Christmas Market 2025 stallholders with no company/brand found: Mahoney Candles (Yeovil), Glass Garden Studio (actually glass gifts), Planted Skincare (companies dissolved) (23 Dec)
 - CH advanced-search names with no brand online: Bear Tree Apothecary, Thistle and Rose Natural Skincare, Soap Street, Handmaidens Soap Co, Lewis Curzon Skincare (23 Dec)
+- Daisy Wicks (Poured in Norfolk): company dissolved after strike-off Oct 2025 (24 Dec)
+- Smith Co Goods (company struck off 2021) and Goldmoss (company wound up by court 2018): skip (24 Dec)
+- Piotis Naturals (Norfolk) and Peak District Candle Company: companies file dormant accounts; Piotis range also includes hair and make-up (24 Dec)
+- Poole Bay Melts, Enchanted Melts, Cherrybaby Melts, Oxfordshire Melts & Candles, Dragonflame, EMBR, Ki Candles, No.38 Candles: active companies, no brand found online (24 Dec)
+- Candle Wise (Benenden, Kent): NOTHS listing out of stock, no maker info found (24 Dec)

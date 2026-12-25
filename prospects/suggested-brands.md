@@ -98,6 +98,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-22 | Seilich (Seilich Botanicals) | seilich.co.uk | Meadow-grown skincare (face oil, lip balm, micellar water, face mist) + herbal teas; botanist Dr Sally Gouldstone (Rosemains Steading, Pathhead, Midlothian); stockists incl. RBGE shop, Burford, Green Tulip, Faire. CH Active SC613333, accounts 27 Nov 2026, CS 12 Nov 2026; Archerfield range Dec 2026 |
 | 2026-12-23 | Soap Folk | (NOTHS / Green Tulip) | Handmade cold-process soap bars, travel soap sets, eye pillows, bath cubes; founder Fiona (Inchbrook Mills, Stroud). Stockists incl. National Trust, RSPB, Woodland Trust shops. CH Active 13703069, CS 2 Dec 2026, accounts Jul 2026 |
 | 2026-12-24 | Embers & Roots | (NOTHS: notonthehighstreet.com/embersandroots) | Soy candles (incl. message/gift candles), reed diffusers, wax melts; family business with woodland workshop at Woolley, Wakefield (~1 hr away). CH Active 11324855, accounts filed 4 Dec 2026, CS Mar 2026; NOTHS 1.3K+ orders, 4.7/5, 1-3 day processing. Range size not confirmed |
+| 2026-12-25 | The Kindred Folk | (Faire / Hidden Scotland shop) | Hand-poured rapeseed-coconut candles in amber jars (~5-10 scents, 150g, ~£15); founders Maura & Jordan, studio near Loch Lomond (since 2020). Stockists Hidden Scotland, V&A Dundee shop. CH Active SC686275 (Dumbarton), accounts 22 Oct 2026, CS Jan 2026 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -176,6 +177,10 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - By The Pines (Simona & Sean, Southport, ~45 min; soy candles + wax melts with wood wicks; NOTHS; featured in Your Home magazine): no company found (AMONG THE PINES Ltd is unrelated), no dated sign of life found (24 Dec). LOCAL, worth a look
 - Littlemore Candle Company (Molly Stevenson, Cassington, Oxfordshire; crystal candles, tealights, wax melts, diffusers): CH Active 11196822, CS Jun 2026; exhibits at Top Drawer and Glee, files full accounts, crystal variants likely push range over 30 (24 Dec)
+
+- Superfly Soap (Anna & Russell Oxenden, Elham, Kent; vegan soap, shampoo, skincare; Frasers Egerton stockist, Produced in Kent member): CH Active 14156808, accounts 19 Oct 2026; newest dated trading news Dec 2024 (25 Dec)
+- Eira Soaps (Meric, Edinburgh; soap bars, shampoo bars, clay mask; Summerhall maker, bambu-living stockist): no company found, no dated sign of life (25 Dec)
+- Dufftons Milk Soap (Aberdeenshire AB42): only a directory listing found (25 Dec)
 
 ## Skipped (and why)
 
@@ -280,3 +285,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Piotis Naturals (Norfolk) and Peak District Candle Company: companies file dormant accounts; Piotis range also includes hair and make-up (24 Dec)
 - Poole Bay Melts, Enchanted Melts, Cherrybaby Melts, Oxfordshire Melts & Candles, Dragonflame, EMBR, Ki Candles, No.38 Candles: active companies, no brand found online (24 Dec)
 - Candle Wise (Benenden, Kent): NOTHS listing out of stock, no maker info found (24 Dec)
+- Heidrun Cosmetics (Kirkwall): company has overdue accounts and a strike-off notice (Mar 2025) (25 Dec)
+- Scent26 Candle Co: no match; nearest company dissolved 2026 (25 Dec)
+- The Scottish Aqua Soap Co: company dates from 1960, files small-company accounts, too big (25 Dec)
+- Orkney Soap, The Soap Sisters, No Lye It's Soap, Soap in le Wold, Soap De La Cour, Nene Valley Soap & Honey, The Soap Baa, Black Heart Soap, Poppy's Natural Dog Treats, Donks Dog Stuff, Son of a Wick, Wind & Wick, Flower + Wick, Tide & Wick, Bramble and Wick: active companies, no brand found online (25 Dec)

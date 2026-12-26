@@ -182,6 +182,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Eira Soaps (Meric, Edinburgh; soap bars, shampoo bars, clay mask; Summerhall maker, bambu-living stockist): no company found, no dated sign of life (25 Dec)
 - Dufftons Milk Soap (Aberdeenshire AB42): only a directory listing found (25 Dec)
 
+- Lomond Paper Co (Sarah, Helensburgh; Scottish greeting cards + notecard sets; Faire, Creoate, Holly): CH Active SC834521, accounts Jun 2026, CS Jan 2026; card designs likely well over 30, newest dated Faire reviews 2025 (26 Dec)
+- Okiki Skincare (Ade & Antonia Ogunsola, Ashford, Kent; West African-inspired soaps, balms, scrubs, body wash, lotions, haircare, candles; Kent Farmers' Market, Top Drawer, ClassBento): CH Active 10473000, CS 20 Oct 2026; range too broad (26 Dec)
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -289,3 +292,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Scent26 Candle Co: no match; nearest company dissolved 2026 (25 Dec)
 - The Scottish Aqua Soap Co: company dates from 1960, files small-company accounts, too big (25 Dec)
 - Orkney Soap, The Soap Sisters, No Lye It's Soap, Soap in le Wold, Soap De La Cour, Nene Valley Soap & Honey, The Soap Baa, Black Heart Soap, Poppy's Natural Dog Treats, Donks Dog Stuff, Son of a Wick, Wind & Wick, Flower + Wick, Tide & Wick, Bramble and Wick: active companies, no brand found online (25 Dec)
+- Ink & Bloom (stationery): INK & BLOOM LTD dissolved 22 Dec 2026 (26 Dec)
+- Peach and Peony (London candles/workshops): company active (Watford, CS Oct 2026) but no shop found online (26 Dec)
+- Paper & Word (Wirral), The Paper Whelk, Paper Yam, Polly's Paper Garden: active companies, no brand found online (26 Dec)
+- Ceramics makers from CH search: fragile, skipped as poor fit for storage/shipping (26 Dec)

@@ -185,6 +185,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Lomond Paper Co (Sarah, Helensburgh; Scottish greeting cards + notecard sets; Faire, Creoate, Holly): CH Active SC834521, accounts Jun 2026, CS Jan 2026; card designs likely well over 30, newest dated Faire reviews 2025 (26 Dec)
 - Okiki Skincare (Ade & Antonia Ogunsola, Ashford, Kent; West African-inspired soaps, balms, scrubs, body wash, lotions, haircare, candles; Kent Farmers' Market, Top Drawer, ClassBento): CH Active 10473000, CS 20 Oct 2026; range too broad (26 Dec)
 
+- Happy Hound Artisan Bakery (Jan & Hannah Brookes, Ryde, Isle of Wight; natural dog treats, island stockists, 24/7 Pup Pantry; shortlisted 2026 Animal Star Awards): CH Active 15250153 but a filing shows OVERDUE (CS last Nov 2025); recheck in a few weeks. Island shipping costs could make a mainland 3PL attractive (27 Dec)
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -296,3 +298,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Peach and Peony (London candles/workshops): company active (Watford, CS Oct 2026) but no shop found online (26 Dec)
 - Paper & Word (Wirral), The Paper Whelk, Paper Yam, Polly's Paper Garden: active companies, no brand found online (26 Dec)
 - Ceramics makers from CH search: fragile, skipped as poor fit for storage/shipping (26 Dec)
+- Naturally Doggielicious Treats (South Shields): company dissolved 29 Dec 2026 via strike-off (27 Dec)
+- Life of Riley (Market Drayton dog bakery): 250+ stockists, mainly B2B, large unit, too big (27 Dec)
+- Afternoon Paws (Finchampstead dog bakery): mostly personalised treat gift sets (27 Dec)
+- Bayside Melt Company, LMP Wax Melts, Souk Wax Melts (Folksy): too small / shop empty (27 Dec)
+- Pet Forage, Supernature Pet, The Pet Treats Company, Vesper & Co Bakery and collar companies from CH search: no brand found online (27 Dec)

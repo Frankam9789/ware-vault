@@ -99,6 +99,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-23 | Soap Folk | (NOTHS / Green Tulip) | Handmade cold-process soap bars, travel soap sets, eye pillows, bath cubes; founder Fiona (Inchbrook Mills, Stroud). Stockists incl. National Trust, RSPB, Woodland Trust shops. CH Active 13703069, CS 2 Dec 2026, accounts Jul 2026 |
 | 2026-12-24 | Embers & Roots | (NOTHS: notonthehighstreet.com/embersandroots) | Soy candles (incl. message/gift candles), reed diffusers, wax melts; family business with woodland workshop at Woolley, Wakefield (~1 hr away). CH Active 11324855, accounts filed 4 Dec 2026, CS Mar 2026; NOTHS 1.3K+ orders, 4.7/5, 1-3 day processing. Range size not confirmed |
 | 2026-12-25 | The Kindred Folk | (Faire / Hidden Scotland shop) | Hand-poured rapeseed-coconut candles in amber jars (~5-10 scents, 150g, ~£15); founders Maura & Jordan, studio near Loch Lomond (since 2020). Stockists Hidden Scotland, V&A Dundee shop. CH Active SC686275 (Dumbarton), accounts 22 Oct 2026, CS Jan 2026 |
+| 2026-12-28 | Bristolmade | bristolmade.co.uk | Zero-waste natural/organic vegan skincare in glass jars with aluminium lids (e.g. beetroot face polish), handmade in small batches in Bristol by Lisa Stanford. NOTHS, Creoate, Prior Shop, Organics.com. CH Active 13561063 (accounts 28 Aug 2026, CS Aug 2026, PSC change 23 Sep 2026); blog posts Jun-Aug 2026. Range and review count not confirmed |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -186,6 +187,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Okiki Skincare (Ade & Antonia Ogunsola, Ashford, Kent; West African-inspired soaps, balms, scrubs, body wash, lotions, haircare, candles; Kent Farmers' Market, Top Drawer, ClassBento): CH Active 10473000, CS 20 Oct 2026; range too broad (26 Dec)
 
 - Happy Hound Artisan Bakery (Jan & Hannah Brookes, Ryde, Isle of Wight; natural dog treats, island stockists, 24/7 Pup Pantry; shortlisted 2026 Animal Star Awards): CH Active 15250153 but a filing shows OVERDUE (CS last Nov 2025); recheck in a few weeks. Island shipping costs could make a mainland 3PL attractive (27 Dec)
+
+- Obvs Skincare (Sian Louise, Warsash, Southampton; COSMOS organic vegan skincare for eczema/acne; Superdrug marketplace 34 listings incl. gift sets, Faire, Creoate): CH Active 12590544 (CS May 2026, accounts Feb 2026). Newest dated activity is a 2026 PEA Award win on 23 Jun 2026, about 6 months ago, so held back; recheck for a recent post or review (28 Dec)
+- Made By Coopers (Clare Cooper, Benfleet, Essex; pillow sprays, bath salts, serums; about 24 products): CH Active 10566978 (accounts 26 Sep 2026). Stocked by Superdrug, AllBeauty and Sostter, so probably bigger and wholesale-led; check whether they use a 3PL before suggesting (28 Dec)
 
 ## Skipped (and why)
 
@@ -303,3 +307,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Afternoon Paws (Finchampstead dog bakery): mostly personalised treat gift sets (27 Dec)
 - Bayside Melt Company, LMP Wax Melts, Souk Wax Melts (Folksy): too small / shop empty (27 Dec)
 - Pet Forage, Supernature Pet, The Pet Treats Company, Vesper & Co Bakery and collar companies from CH search: no brand found online (27 Dec)
+- Stripped Ltd (Eastbourne): company dissolved 3 Nov 2026 via strike-off (28 Dec)
+- Londe Botanics (Bristol): no matching company found; not researched further (28 Dec)
+- Beyond Organic Skincare (Canary Wharf, company since 2006): established, not a small new brand (28 Dec)
+- Puremess (Haslemere): CH Active but no trading evidence found (28 Dec)
+- Bumpkin Organics, Wild Shore (N.I.), Wild Source, Wild Botanix, Handmade Organics, Arike Organics, Blanna Organics, Mémoire Beauty (CH skincare search): no brand found online (28 Dec)

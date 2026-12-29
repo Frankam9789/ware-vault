@@ -100,6 +100,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-24 | Embers & Roots | (NOTHS: notonthehighstreet.com/embersandroots) | Soy candles (incl. message/gift candles), reed diffusers, wax melts; family business with woodland workshop at Woolley, Wakefield (~1 hr away). CH Active 11324855, accounts filed 4 Dec 2026, CS Mar 2026; NOTHS 1.3K+ orders, 4.7/5, 1-3 day processing. Range size not confirmed |
 | 2026-12-25 | The Kindred Folk | (Faire / Hidden Scotland shop) | Hand-poured rapeseed-coconut candles in amber jars (~5-10 scents, 150g, ~£15); founders Maura & Jordan, studio near Loch Lomond (since 2020). Stockists Hidden Scotland, V&A Dundee shop. CH Active SC686275 (Dumbarton), accounts 22 Oct 2026, CS Jan 2026 |
 | 2026-12-28 | Bristolmade | bristolmade.co.uk | Zero-waste natural/organic vegan skincare in glass jars with aluminium lids (e.g. beetroot face polish), handmade in small batches in Bristol by Lisa Stanford. NOTHS, Creoate, Prior Shop, Organics.com. CH Active 13561063 (accounts 28 Aug 2026, CS Aug 2026, PSC change 23 Sep 2026); blog posts Jun-Aug 2026. Range and review count not confirmed |
+| 2026-12-29 | SYLKI | sylki.co.uk | Handmade 22-momme mulberry silk scrunchies, headbands, bows/barrettes, pillowcases, scarves, plus a new 2026 acetate claw clip. Mother-daughter team (Ellie Semedo), hand-sewn in a London studio since 2021, 26,000+ orders. Own site, Faire, Wolf & Badger. CH Active 12979294 (CS 19 Nov 2026, PSC update 23 Dec 2026). Range not counted; colour variants may push it past 30 |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -190,6 +191,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - Obvs Skincare (Sian Louise, Warsash, Southampton; COSMOS organic vegan skincare for eczema/acne; Superdrug marketplace 34 listings incl. gift sets, Faire, Creoate): CH Active 12590544 (CS May 2026, accounts Feb 2026). Newest dated activity is a 2026 PEA Award win on 23 Jun 2026, about 6 months ago, so held back; recheck for a recent post or review (28 Dec)
 - Made By Coopers (Clare Cooper, Benfleet, Essex; pillow sprays, bath salts, serums; about 24 products): CH Active 10566978 (accounts 26 Sep 2026). Stocked by Superdrug, AllBeauty and Sostter, so probably bigger and wholesale-led; check whether they use a 3PL before suggesting (28 Dec)
+
+- Mål Paper (Uffington, Stamford; Daily Goal Setter planner, desk pads, mindfulness cards; small range): CH Active 12790131 (accounts 23 Oct 2026, CS 30 Jun 2026). But Trustpilot is 2.0 from 11 reviews, with complaints of orders not arriving and no customer service; newest dated review is about Jun 2026. Possible ops-help angle, but risky (29 Dec)
+- Sister Paper Co. (Emma, London; hand-painted notebooks, 2026-27 diaries, greeting cards, gift wrap; Faire, Papersmiths, Acorn & Pip): CH Active 13859402 (accounts 10 Dec 2026). Range looks too big (shop has 3+ pages incl. many card designs) (29 Dec)
 
 ## Skipped (and why)
 
@@ -312,3 +316,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Beyond Organic Skincare (Canary Wharf, company since 2006): established, not a small new brand (28 Dec)
 - Puremess (Haslemere): CH Active but no trading evidence found (28 Dec)
 - Bumpkin Organics, Wild Shore (N.I.), Wild Source, Wild Botanix, Handmade Organics, Arike Organics, Blanna Organics, Mémoire Beauty (CH skincare search): no brand found online (28 Dec)
+- Silk & Strand Ltd (Romsey, incorporated 27 Oct 2026): brand Silk + Strand already listed (29 Dec)
+- Fabulous Planning Stationery, Opulent Stationery, Serenity Stationery, The Luxury Stationery Company, Arthey Paper Designs, Farrah & Eve Paper Co, Thriveology Paper Company, Bows and Bobbles (CH searches): not researched or no brand found (29 Dec)
+- Edenah, Cinda Clark Design (silk scrunchies): not checked further (29 Dec)

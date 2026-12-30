@@ -195,6 +195,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Mål Paper (Uffington, Stamford; Daily Goal Setter planner, desk pads, mindfulness cards; small range): CH Active 12790131 (accounts 23 Oct 2026, CS 30 Jun 2026). But Trustpilot is 2.0 from 11 reviews, with complaints of orders not arriving and no customer service; newest dated review is about Jun 2026. Possible ops-help angle, but risky (29 Dec)
 - Sister Paper Co. (Emma, London; hand-painted notebooks, 2026-27 diaries, greeting cards, gift wrap; Faire, Papersmiths, Acorn & Pip): CH Active 13859402 (accounts 10 Dec 2026). Range looks too big (shop has 3+ pages incl. many card designs) (29 Dec)
 
+- Salt + Steam (Lily Hartley, solo maker, workshop near York; bath salts, facial steams, clay masks, scrubs, oils, shampoo bars): clearly active (homepage shut for Christmas break and back 5 Jan; Yule salts on backorder; stockist preorder due Oct 2026; blog Jan/Mar 2026). Stockists include National Trust, Green Tulip, Life Before Plastic and Chirpy; Faire; exhibits at Top Drawer. Held back: range probably 40+ items (many blends x sizes), and the company record could not be checked (Companies House returned 403 on 30 Dec). Recheck the range; good fit otherwise (30 Dec)
+- The Little Peace Company (family business, Belper, Derbyshire, est. 2019; Himalayan bath salts in about 6 blends, bath melts, room mists, soy candles, wax melts, gift sets): CH Active 14839033 per search snippet (CS 13 May 2026, accounts Feb 2026). On NOTHS, Etsy (107 reviews, 5 stars), Ankorstore, Creoate and indie stockists. Held back: no dated activity after May 2026, and the range is probably 30-40 (30 Dec)
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -319,3 +322,5 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Silk & Strand Ltd (Romsey, incorporated 27 Oct 2026): brand Silk + Strand already listed (29 Dec)
 - Fabulous Planning Stationery, Opulent Stationery, Serenity Stationery, The Luxury Stationery Company, Arthey Paper Designs, Farrah & Eve Paper Co, Thriveology Paper Company, Bows and Bobbles (CH searches): not researched or no brand found (29 Dec)
 - Edenah, Cinda Clark Design (silk scrunchies): not checked further (29 Dec)
+- Salix Moon Apothecary, The Natural Beauty Pot, Boucle (NOTHS bath salts): not checked further; Companies House blocked (30 Dec)
+- Calm & Cosy Bath Salts (Folksy): made to order, too small (30 Dec)

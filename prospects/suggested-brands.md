@@ -101,6 +101,7 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 | 2026-12-25 | The Kindred Folk | (Faire / Hidden Scotland shop) | Hand-poured rapeseed-coconut candles in amber jars (~5-10 scents, 150g, ~£15); founders Maura & Jordan, studio near Loch Lomond (since 2020). Stockists Hidden Scotland, V&A Dundee shop. CH Active SC686275 (Dumbarton), accounts 22 Oct 2026, CS Jan 2026 |
 | 2026-12-28 | Bristolmade | bristolmade.co.uk | Zero-waste natural/organic vegan skincare in glass jars with aluminium lids (e.g. beetroot face polish), handmade in small batches in Bristol by Lisa Stanford. NOTHS, Creoate, Prior Shop, Organics.com. CH Active 13561063 (accounts 28 Aug 2026, CS Aug 2026, PSC change 23 Sep 2026); blog posts Jun-Aug 2026. Range and review count not confirmed |
 | 2026-12-29 | SYLKI | sylki.co.uk | Handmade 22-momme mulberry silk scrunchies, headbands, bows/barrettes, pillowcases, scarves, plus a new 2026 acetate claw clip. Mother-daughter team (Ellie Semedo), hand-sewn in a London studio since 2021, 26,000+ orders. Own site, Faire, Wolf & Badger. CH Active 12979294 (CS 19 Nov 2026, PSC update 23 Dec 2026). Range not counted; colour variants may push it past 30 |
+| 2026-12-31 | Little Miss London | littlemisslondon.co.uk | Hand-poured soy-blend candles named after London areas (Chelsea, Shoreditch, Mayfair, Camden, Notting Hill, Primrose Hill, Covent Garden, Wimbledon; Paris; Christmas edition), plus reed diffusers, hand wash and lotion. Founder Linda Botten-Brett; returns address Matlock, Derbyshire. Sells on own site, NOTHS, Etsy, Amazon, ASOS, Wolf & Badger, Heathrow boutique; Top Drawer Aug 2025. CH Active 09888406 (CS 20 Nov 2026, accounts Aug 2026). Range about 25-35; check whether Amazon is FBA |
 
 ## Seen but not suggested yet (possible future picks)
 
@@ -195,8 +196,10 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Mål Paper (Uffington, Stamford; Daily Goal Setter planner, desk pads, mindfulness cards; small range): CH Active 12790131 (accounts 23 Oct 2026, CS 30 Jun 2026). But Trustpilot is 2.0 from 11 reviews, with complaints of orders not arriving and no customer service; newest dated review is about Jun 2026. Possible ops-help angle, but risky (29 Dec)
 - Sister Paper Co. (Emma, London; hand-painted notebooks, 2026-27 diaries, greeting cards, gift wrap; Faire, Papersmiths, Acorn & Pip): CH Active 13859402 (accounts 10 Dec 2026). Range looks too big (shop has 3+ pages incl. many card designs) (29 Dec)
 
-- Salt + Steam (Lily Hartley, solo maker, workshop near York; bath salts, facial steams, clay masks, scrubs, oils, shampoo bars): clearly active (homepage shut for Christmas break and back 5 Jan; Yule salts on backorder; stockist preorder due Oct 2026; blog Jan/Mar 2026). Stockists include National Trust, Green Tulip, Life Before Plastic and Chirpy; Faire; exhibits at Top Drawer. Held back: range probably 40+ items (many blends x sizes), and the company record could not be checked (Companies House returned 403 on 30 Dec). Recheck the range; good fit otherwise (30 Dec)
+- Salt + Steam (Lily Hartley, solo maker, workshop near York; bath salts, facial steams, clay masks, scrubs, oils, shampoo bars): clearly active (homepage shut for Christmas break and back 5 Jan; Yule salts on backorder; stockist preorder due Oct 2026; blog Jan/Mar 2026). Stockists include National Trust, Green Tulip, Life Before Plastic and Chirpy; Faire; exhibits at Top Drawer. Held back: range probably 40+ items (many blends x sizes), and the company record could not be checked on 30 Dec (Companies House 403); rechecked 31 Dec: SALT AND STEAM LTD 12725926 (Buttercrambe, York) Active, CS 8 Apr 2026, accounts 13 Apr 2026. Recheck the range; good fit otherwise (30 Dec)
 - The Little Peace Company (family business, Belper, Derbyshire, est. 2019; Himalayan bath salts in about 6 blends, bath melts, room mists, soy candles, wax melts, gift sets): CH Active 14839033 per search snippet (CS 13 May 2026, accounts Feb 2026). On NOTHS, Etsy (107 reviews, 5 stars), Ankorstore, Creoate and indie stockists. Held back: no dated activity after May 2026, and the range is probably 30-40 (30 Dec)
+
+- The Chelsea Candle Company (founder Paul, Battersea SW11; soy candles themed on London boroughs; Top Drawer listing): CH Active 14767386 (accounts 21 Dec 2026, CS Apr 2026). No dated trading evidence found; range unknown (31 Dec)
 
 ## Skipped (and why)
 
@@ -324,3 +327,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Edenah, Cinda Clark Design (silk scrunchies): not checked further (29 Dec)
 - Salix Moon Apothecary, The Natural Beauty Pot, Boucle (NOTHS bath salts): not checked further; Companies House blocked (30 Dec)
 - Calm & Cosy Bath Salts (Folksy): made to order, too small (30 Dec)
+- The Brixton Candle Company (Herne Hill): company dissolved 11 Aug 2026 (voluntary strike-off) - CLOSED (31 Dec)
+- The New Forest Candle Company (Vikkie, Wimborne): in-house team of 12 and range includes bath, body and skincare, too big (31 Dec)
+- Chelsea Candle (Chelsey O'Neill, Kent; est. 2015): no recent evidence found (31 Dec)
+- Carly's Candle Company (Top Drawer): only match is a company incorporated Sep 2026 in Blisworth; not checked further (31 Dec)
+- Isle of Arran Candle Co, Conwy Candle Co, Humble Flame Candle Co, Wicked Candle Co, Fine English Candle Co, Osprey Candle & Giftware (CH search): no brand found online (31 Dec)

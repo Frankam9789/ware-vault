@@ -201,6 +201,9 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 
 - The Chelsea Candle Company (founder Paul, Battersea SW11; soy candles themed on London boroughs; Top Drawer listing): CH Active 14767386 (accounts 21 Dec 2026, CS Apr 2026). No dated trading evidence found; range unknown (31 Dec)
 
+- Kodes (Morena Fiore, Tottenham, since 2015; aromatherapy lava-bead diffuser bracelets, necklaces and glasses chains at about £22-33, roller-oil gift sets; NOTHS, Etsy, Creoate, Faire, Urban Makers): Gift of the Year 2026 category winner (May 2026) and Highly Commended 2024. No company found on Companies House (sole trader?). Held back: newest dated evidence is May 2026, about 7 months old, and the jewellery range (about 25-30+ pieces) is not confirmed. Low-value costume jewellery, so not expensive stock (1 Jan)
+- Jelly Melts (Burnley, Lancashire, near Manchester; family-run gel wax melts, 30 g with 32+ hr burn; Faire; says it featured in British Vogue): CH Active 14016307 (accounts 22 Dec 2026, CS Apr 2026). Held back: scents "inspired by perfumes, aftershaves, laundry and many more" suggests a large dupe scent list; confirm the range before suggesting (1 Jan)
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -332,3 +335,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Chelsea Candle (Chelsey O'Neill, Kent; est. 2015): no recent evidence found (31 Dec)
 - Carly's Candle Company (Top Drawer): only match is a company incorporated Sep 2026 in Blisworth; not checked further (31 Dec)
 - Isle of Arran Candle Co, Conwy Candle Co, Humble Flame Candle Co, Wicked Candle Co, Fine English Candle Co, Osprey Candle & Giftware (CH search): no brand found online (31 Dec)
+- Gift of the Year 2026 finalists Spiracle (audiobook cards), Gift Republic, Cotton Twist, Pikkii, Elite Tins, Charlie & Ivy's, Namaste: not a fit (games, food, bigger companies or not small-product brands) (1 Jan)
+- Kodesafe Ltd (Warrington): dissolved 10 Nov 2026 - not a brand, just a name match (1 Jan)
+- Afan Valley Melts, Wicked Melts, Scentology Melts, LYB Melts and More, Kentish Scents, Postcode Scents, Arboris Luxury Scents, Sirrah Scents, Teddy Eva Scents, Kalm Wellbeing Scents, Alika Scents (CH searches): no brand found online (1 Jan)

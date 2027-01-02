@@ -204,6 +204,8 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Kodes (Morena Fiore, Tottenham, since 2015; aromatherapy lava-bead diffuser bracelets, necklaces and glasses chains at about £22-33, roller-oil gift sets; NOTHS, Etsy, Creoate, Faire, Urban Makers): Gift of the Year 2026 category winner (May 2026) and Highly Commended 2024. No company found on Companies House (sole trader?). Held back: newest dated evidence is May 2026, about 7 months old, and the jewellery range (about 25-30+ pieces) is not confirmed. Low-value costume jewellery, so not expensive stock (1 Jan)
 - Jelly Melts (Burnley, Lancashire, near Manchester; family-run gel wax melts, 30 g with 32+ hr burn; Faire; says it featured in British Vogue): CH Active 14016307 (accounts 22 Dec 2026, CS Apr 2026). Held back: scents "inspired by perfumes, aftershaves, laundry and many more" suggests a large dupe scent list; confirm the range before suggesting (1 Jan)
 
+- Whist (Kerry Hawkins, Horndon on the Hill, Essex; vegan aromatherapy candles with essential oils and rapeseed wax, a tree planted per candle; since 2021; own site whistuk.com, Willow & Rowe stockist; Artisan Founder journal feature): no company found on Companies House (sole trader?). Held back: no dated activity after Willow & Rowe's Mother's Day 2026 listing (about March), and the range is unknown (2 Jan)
+
 ## Skipped (and why)
 
 - Devon Wick Candle Co: 6,000+ reviews, too big
@@ -338,3 +340,6 @@ Unclear (no confident match): Classic Candle Company (Active company is in Leigh
 - Gift of the Year 2026 finalists Spiracle (audiobook cards), Gift Republic, Cotton Twist, Pikkii, Elite Tins, Charlie & Ivy's, Namaste: not a fit (games, food, bigger companies or not small-product brands) (1 Jan)
 - Kodesafe Ltd (Warrington): dissolved 10 Nov 2026 - not a brand, just a name match (1 Jan)
 - Afan Valley Melts, Wicked Melts, Scentology Melts, LYB Melts and More, Kentish Scents, Postcode Scents, Arboris Luxury Scents, Sirrah Scents, Teddy Eva Scents, Kalm Wellbeing Scents, Alika Scents (CH searches): no brand found online (1 Jan)
+- Coast Candle Co. (Janis MacLean, Nairn; since 2010, company SC442289 Active, CS Feb 2026): has its own shop, 321 reviews and a wide scent range (candles, melts, diffusers); established and range too big (2 Jan)
+- Lovely (Sheffield handmade skincare since 2013, NOTHS): no matching company found; not checked further (2 Jan)
+- Nomad Apothecary, Apothecary Garden (Wells), Bourii Apothecary, HL Botanicals, Irish Aroma Botanicals, CL Botanicals, Lustre Botanicals, Belief Botanicals, Laila London Botanicals, Lovely Botanicals (CH searches): no brand found online (2 Jan)
